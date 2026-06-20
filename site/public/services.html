@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — KryptonIX | Digital Transformation & IT Solutions</title>
+  <meta name="description" content="Explore KryptonIX's full range of services: website development, mobile apps, custom software, ERP, CRM, business automation, cybersecurity, cloud solutions, SEO, and managed IT services." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23E07A5F'/><text x='16' y='22' font-size='18' font-weight='900' text-anchor='middle' fill='%23FAF6F0' font-family='sans-serif'>K</text></svg>" />
+  <link rel="stylesheet" href="assets/css/design-system.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <style>
+    .services-hero-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-5);
+    }
+    .service-detail-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-fog-border-2);
+      border-radius: var(--radius-xl);
+      padding: 36px;
+      transition: all 0.35s var(--ease-out);
+      position: relative;
+    }
+    .service-detail-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--color-cyan), transparent);
+      border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .service-detail-card:hover::before { opacity: 1; }
+    .service-detail-card:hover {
+      border-color: rgba(0,212,255,0.18);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 48px rgba(0,0,0,0.4), 0 0 24px rgba(0,212,255,0.06);
+    }
+    .service-features {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      margin-top: var(--space-5);
+    }
+    .service-feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-3);
+      font-size: var(--text-sm);
+      color: var(--color-ash);
+    }
+    .service-feature-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--color-cyan);
+      flex-shrink: 0;
+      margin-top: 7px;
+    }
+    @media (max-width: 900px) { .services-hero-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { .services-hero-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<div class="noise-overlay" aria-hidden="true"></div>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo" aria-label="KryptonIX Home">
+      <div class="logo-icon" aria-hidden="true">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M3 4L10 10L3 16M11 4H17M11 16H17" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      Krypton<span class="accent">IX</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="services.html" class="nav-link active">Services</a></li>
+      <li><a href="industries.html" class="nav-link">Industries</a></li>
+      <li><a href="solutions.html" class="nav-link">Solutions</a></li>
+      <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-secondary btn-sm">Contact</a>
+      <a href="contact.html#get-started" class="btn btn-primary btn-sm">Get Started</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <a href="services.html" class="nav-link">Services</a>
+  <a href="industries.html" class="nav-link">Industries</a>
+  <a href="solutions.html" class="nav-link">Solutions</a>
+  <a href="portfolio.html" class="nav-link">Portfolio</a>
+  <a href="about.html" class="nav-link">About</a>
+  <a href="pricing.html" class="nav-link">Pricing</a>
+  <a href="blog.html" class="nav-link">Blog</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+  <div style="padding-top:1rem;border-top:1px solid var(--color-fog-border)"><a href="contact.html#get-started" class="btn btn-primary" style="width:100%;justify-content:center">Get Started</a></div>
+</div>
+
+<main>
+
+<!-- Page Header -->
+<header class="page-header">
+  <div class="container">
+    <span class="section-label" style="margin-inline:auto;">What We Do</span>
+    <h1 style="margin-block:var(--space-5);max-width:700px;margin-inline:auto;">18 Services. One Trusted Partner.</h1>
+    <p style="max-width:55ch;margin-inline:auto;font-size:var(--text-lg);">From digital strategy to ongoing support — we cover every technology need your business has, under one roof.</p>
+  </div>
+</header>
+
+<!-- ── DESIGN & DEVELOPMENT ── -->
+<section id="design-dev" class="section">
+  <div class="container">
+    <div style="margin-bottom:var(--space-12);" class="reveal">
+      <span class="section-label">Design & Development</span>
+      <h2 style="margin-bottom:var(--space-4);">Build Your Digital Presence</h2>
+      <p>We craft high-performance digital products — from websites and mobile apps to complex enterprise platforms.</p>
+    </div>
+
+    <div class="services-hero-grid">
+
+      <div class="service-detail-card reveal" id="web-development" data-delay="0">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Website Development</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Professionally designed, conversion-focused websites built on modern frameworks. Responsive, fast, accessible, and SEO-ready from day one.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Corporate &amp; business websites</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Landing pages &amp; campaign sites</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Headless CMS integration</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Performance optimization (Core Web Vitals)</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="mobile-apps" data-delay="80">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Mobile App Development</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Native iOS, Android, and cross-platform mobile applications that are performant, intuitive, and scalable for millions of users.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>React Native &amp; Flutter</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Native Swift &amp; Kotlin</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>App Store &amp; Play Store deployment</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Push notifications &amp; offline support</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="custom-software" data-delay="160">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Custom Software Development</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Bespoke software solutions built precisely to your business logic — not off-the-shelf compromises. We own the architecture end to end.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>SaaS product development</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Internal business tools</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>API development &amp; integration</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Microservices architecture</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="ecommerce" data-delay="0">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">E-Commerce Solutions</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">End-to-end online stores built to convert. Payment gateways, inventory management, order tracking, and real-time analytics included.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Shopify, WooCommerce, custom builds</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Multi-vendor marketplace platforms</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Payment gateway integration</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Order management &amp; fulfillment</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="crm" data-delay="80">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">CRM Development</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Custom CRM systems that centralize your customer data, automate follow-ups, and give your sales team a full 360-degree view of every relationship.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Lead pipeline management</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Email &amp; communication automation</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Sales reporting &amp; forecasting</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Salesforce &amp; HubSpot integrations</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="erp" data-delay="160">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">ERP Solutions</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Enterprise Resource Planning systems that unify your finance, HR, supply chain, and operations into one cohesive platform.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Finance &amp; accounting modules</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>HR &amp; payroll management</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Supply chain &amp; procurement</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Real-time reporting dashboards</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── AUTOMATION & CLOUD ── -->
+<section id="automation-cloud" class="section" style="background:var(--color-deep-slate);">
+  <div class="container">
+    <div style="margin-bottom:var(--space-12);" class="reveal">
+      <span class="section-label">Automation & Cloud</span>
+      <h2 style="margin-bottom:var(--space-4);">Operate Smarter, Scale Faster</h2>
+      <p>Eliminate bottlenecks, reduce manual overhead, and build infrastructure that scales with your growth.</p>
+    </div>
+
+    <div class="services-hero-grid">
+
+      <div class="service-detail-card reveal" id="automation" data-delay="0">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Business Automation</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Automate repetitive workflows, integrate disparate systems, and reduce manual effort with intelligent, event-driven automation pipelines.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Workflow &amp; process automation</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>RPA (Robotic Process Automation)</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Third-party API integrations</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Zapier, Make, n8n pipelines</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="booking" data-delay="80">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Booking Systems</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Purpose-built appointment and reservation platforms for restaurants, clinics, salons, gyms, and service businesses of all types.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Real-time availability management</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Automated reminders &amp; notifications</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Online payment processing</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Staff scheduling &amp; calendar sync</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="inventory" data-delay="160">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Inventory Management</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Real-time stock control, supplier management, barcode scanning, and automated reorder systems to keep your supply chain lean and responsive.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Multi-location stock tracking</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Barcode &amp; QR code scanning</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Supplier &amp; purchase order management</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Low-stock alerts &amp; auto-reorder</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="cloud" data-delay="0">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Cloud Solutions</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Cloud migration, multi-cloud architecture, and fully managed cloud infrastructure on AWS, Azure, and Google Cloud Platform.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Cloud migration &amp; lift-and-shift</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Serverless &amp; containerized architectures</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Infrastructure as Code (Terraform)</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Cost optimization &amp; monitoring</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="infrastructure" data-delay="80">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">IT Infrastructure Modernization</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Modernize legacy systems, migrate on-premise servers, and redesign your IT architecture for reliability, performance, and future growth.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Legacy system modernization</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Network design &amp; optimization</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Disaster recovery planning</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>DevOps &amp; CI/CD implementation</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="managed-it" data-delay="160">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Managed IT Services</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Proactive, around-the-clock management of your IT environment — so you can focus on running your business while we keep the lights on.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>24/7 infrastructure monitoring</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Helpdesk &amp; technical support</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Patch management &amp; updates</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>SLA-backed response times</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SECURITY & GROWTH ── -->
+<section id="security-growth" class="section">
+  <div class="container">
+    <div style="margin-bottom:var(--space-12);" class="reveal">
+      <span class="section-label">Security & Growth</span>
+      <h2 style="margin-bottom:var(--space-4);">Protect, Optimize & Grow</h2>
+      <p>Defend your digital assets and grow your online presence with data-driven security and marketing services.</p>
+    </div>
+
+    <div class="services-hero-grid">
+
+      <div class="service-detail-card reveal" id="cybersecurity" data-delay="0">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Cybersecurity Solutions</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Comprehensive security programs — from penetration testing and threat detection to compliance frameworks and employee security training.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Penetration testing &amp; vulnerability assessment</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>SIEM &amp; threat monitoring</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>ISO 27001, GDPR, SOC 2 compliance</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Security awareness training</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="seo" data-delay="80">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">SEO Services</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Technical SEO, on-page optimization, and content strategy that builds long-term organic traffic growth and improves search rankings.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Technical SEO audit &amp; fixes</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Keyword research &amp; content strategy</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Link building &amp; authority growth</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Local SEO for brick-and-mortar businesses</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="marketing" data-delay="160">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Digital Marketing</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Data-driven paid advertising, social media management, email campaigns, and conversion rate optimization to grow your customer base.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Google &amp; Meta Ads management</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Social media strategy &amp; content</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Email marketing automation</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Conversion rate optimization (CRO)</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="consulting" data-delay="0">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">IT Consulting</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Strategic technology advisory — helping leadership teams define digital roadmaps, evaluate vendors, and make confident technology investments.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Digital transformation roadmapping</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Technology stack evaluation</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Vendor selection &amp; procurement</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>CTO-as-a-Service for startups</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="support" data-delay="80">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.72 16"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Maintenance & Support</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">Keep your digital products healthy, secure, and growing with regular maintenance, monitoring, and dedicated support from our engineers.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Bug fixes &amp; patch management</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Performance monitoring &amp; alerts</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Feature additions &amp; enhancements</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Dedicated support channels</div>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal" id="digital-transformation" data-delay="160">
+        <div class="icon-box" style="margin-bottom:var(--space-5);">
+          <svg viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+        </div>
+        <h3 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-3);letter-spacing:-.02em;">Digital Transformation</h3>
+        <p style="font-size:var(--text-sm);color:var(--color-ash);line-height:1.7;max-width:none;">End-to-end organizational transformation — from digitizing manual processes to building enterprise platforms that redefine how your business operates.</p>
+        <div class="service-features">
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Process digitization &amp; optimization</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Legacy system replacement</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>Change management support</div>
+          <div class="service-feature-item"><div class="service-feature-dot"></div>KPI tracking &amp; ROI measurement</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="background:var(--color-deep-slate);">
+  <div class="container">
+    <div class="cta-section reveal">
+      <span class="section-label" style="margin-inline:auto;">Ready to Begin?</span>
+      <h2 style="margin-block:var(--space-6);">Not Sure Which Service You Need?</h2>
+      <p style="max-width:50ch;margin-inline:auto;margin-bottom:var(--space-10);font-size:var(--text-lg);">Our consultants will assess your situation and recommend the right combination of services for your goals and budget.</p>
+      <a href="contact.html#get-started" class="btn btn-primary btn-lg" id="services-cta">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        Book a Free Consultation
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:var(--space-4);display:inline-flex;">
+          <div class="logo-icon" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="M3 4L10 10L3 16M11 4H17M11 16H17" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          Krypton<span class="accent">IX</span>
+        </a>
+        <p>Helping businesses grow through technology. Your trusted digital transformation partner.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-link" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h6>Services</h6><ul class="footer-links"><li><a href="services.html#web-development" class="footer-link">Website Development</a></li><li><a href="services.html#mobile-apps" class="footer-link">Mobile Apps</a></li><li><a href="services.html#custom-software" class="footer-link">Custom Software</a></li><li><a href="services.html#ecommerce" class="footer-link">E-Commerce</a></li><li><a href="services.html#cybersecurity" class="footer-link">Cybersecurity</a></li></ul></div>
+      <div class="footer-col"><h6>Company</h6><ul class="footer-links"><li><a href="about.html" class="footer-link">About Us</a></li><li><a href="portfolio.html" class="footer-link">Portfolio</a></li><li><a href="careers.html" class="footer-link">Careers</a></li><li><a href="blog.html" class="footer-link">Blog</a></li></ul></div>
+      <div class="footer-col"><h6>Solutions</h6><ul class="footer-links"><li><a href="solutions.html#erp" class="footer-link">ERP Solutions</a></li><li><a href="solutions.html#crm" class="footer-link">CRM Development</a></li><li><a href="solutions.html#booking" class="footer-link">Booking Systems</a></li><li><a href="solutions.html#managed-it" class="footer-link">Managed IT</a></li></ul></div>
+      <div class="footer-col"><h6>Contact</h6><ul class="footer-links"><li><a href="contact.html" class="footer-link">Contact Us</a></li><li><a href="pricing.html" class="footer-link">Pricing</a></li><li><a href="faq.html" class="footer-link">FAQ</a></li><li><a href="mailto:hello@kryptonix.com" class="footer-link">hello@kryptonix.com</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">&copy; 2025 KryptonIX. All rights reserved.</p>
+      <nav class="footer-legal"><a href="privacy.html" class="footer-link">Privacy Policy</a><a href="terms.html" class="footer-link">Terms &amp; Conditions</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
+

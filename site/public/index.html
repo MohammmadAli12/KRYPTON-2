@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KryptonIX — Build, Grow & Transform Your Business with Custom Digital Solutions</title>
+  <meta name="description" content="KryptonIX is a Digital Transformation, IT Services & Software Solutions company. We build websites, mobile apps, custom software, ERP, CRM, automation systems and more. Trusted by startups, SMEs and enterprises worldwide." />
+  <meta name="keywords" content="digital transformation, IT services, software development, website development, mobile app development, ERP, CRM, cybersecurity, cloud solutions, business automation" />
+  <meta property="og:title" content="KryptonIX — Digital Transformation & IT Solutions" />
+  <meta property="og:description" content="We design and develop websites, mobile applications, business automation systems, and digital solutions that help businesses succeed in the digital era." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23E07A5F'/><text x='16' y='22' font-size='18' font-weight='900' text-anchor='middle' fill='%23FAF6F0' font-family='sans-serif'>K</text></svg>" />
+  <link rel="stylesheet" href="assets/css/design-system.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/js/react-bundle.css" />
+</head>
+<body>
+
+<!-- Noise overlay (texture) -->
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<!-- Scroll Progress -->
+<div id="scroll-progress" role="progressbar" aria-hidden="true"></div>
+
+<!-- ═══════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════ -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <!-- Logo -->
+    <a href="index.html" class="nav-logo" id="nav-logo" aria-label="KryptonIX Home">
+      <div class="logo-icon" aria-hidden="true">
+        <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 4L10 10L3 16M11 4H17M11 16H17" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      Krypton<span class="accent">IX</span>
+    </a>
+
+    <!-- Desktop Links -->
+    <ul class="nav-links" role="list">
+      <li><a href="#services" class="nav-link" id="nav-services">Services</a></li>
+      <li><a href="#industries" class="nav-link" id="nav-industries">Industries</a></li>
+      <li><a href="#process" class="nav-link" id="nav-solutions">Process</a></li>
+      <li><a href="#portfolio" class="nav-link" id="nav-portfolio">Portfolio</a></li>
+      <li><a href="#testimonials" class="nav-link" id="nav-about">Testimonials</a></li>
+      <li><a href="#faq" class="nav-link" id="nav-pricing">FAQ</a></li>
+    </ul>
+
+    <!-- Actions -->
+    <div class="nav-actions">
+      <a href="#contact-form" class="btn btn-secondary btn-sm" id="nav-contact-link">Contact</a>
+      <a href="#contact-form" class="btn btn-primary btn-sm" id="nav-cta">Get Started</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Toggle mobile menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+  <a href="#services" class="nav-link">Services</a>
+  <a href="#industries" class="nav-link">Industries</a>
+  <a href="#process" class="nav-link">Process</a>
+  <a href="#portfolio" class="nav-link">Portfolio</a>
+  <a href="#testimonials" class="nav-link">Testimonials</a>
+  <a href="#faq" class="nav-link">FAQ</a>
+  <a href="#contact-form" class="nav-link">Contact</a>
+  <div style="padding-top:1rem;border-top:1px solid var(--color-fog-border)">
+    <a href="#contact-form" class="btn btn-primary" style="width:100%;justify-content:center">Get Started</a>
+  </div>
+</div>
+
+<main>
+
+<!-- ═══════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════ -->
+<section id="hero" style="position:relative;overflow:clip;padding-inline:clamp(1.25rem,4vw,3rem);">
+  <!-- Background grid -->
+  <div class="hero-bg-grid" aria-hidden="true"></div>
+  <!-- Background 4K Video -->
+  <div style="position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden;">
+    <video id="hero-bg-video" autoplay muted playsinline aria-hidden="true" style="object-fit: cover; width: 100%; height: 100%; image-rendering: high-quality; filter: saturate(1.1);">
+      <source src="assets/hero-video.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div style="max-width:var(--max-width);margin-inline:auto;">
+    <div class="hero-section">
+      <!-- Left: Content -->
+      <div class="hero-content">
+        <p class="hero-eyebrow" id="hero-eyebrow">Digital Transformation Partner</p>
+
+        <h1 class="hero-heading" id="hero-heading" style="color: #FFFFFF !important;">
+          <span class="line-anim" style="animation-delay: 0.1s">Build, Grow, and</span><br/>
+          <span class="line-anim" style="animation-delay: 0.3s">Transform Your Business</span><br/>
+          <span class="line-anim" style="animation-delay: 0.5s">with <span class="word-highlight" style="color: var(--color-cyan) !important;">Custom Digital</span></span><br/>
+          <span class="line-anim" style="animation-delay: 0.7s">Solutions</span>
+        </h1>
+
+        <p class="hero-description reveal" data-delay="800" style="color: #FFFFFF !important;">
+          We design and develop websites, mobile applications, business automation systems, enterprise software, and digital solutions that help businesses succeed in the digital era.
+        </p>
+
+        <div class="hero-actions">
+          <a href="contact.html#get-started" class="btn btn-primary btn-lg glow-btn" id="hero-cta-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Start Your Project
+          </a>
+          <a href="portfolio.html" class="btn btn-secondary btn-lg" id="hero-cta-secondary">
+            View Our Work
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="hero-metric">
+            <div class="hero-metric-value"><span data-counter data-target="180" data-suffix="+">0+</span></div>
+            <div class="hero-metric-label">Projects Delivered</div>
+          </div>
+          <div class="hero-metric">
+            <div class="hero-metric-value"><span data-counter data-target="12" data-suffix="+">0+</span></div>
+            <div class="hero-metric-label">Industries Served</div>
+          </div>
+          <div class="hero-metric">
+            <div class="hero-metric-value"><span data-counter data-target="8" data-suffix="+">0+</span></div>
+            <div class="hero-metric-label">Years of Experience</div>
+          </div>
+          <div class="hero-metric">
+            <div class="hero-metric-value"><span data-counter data-target="40" data-suffix="+">0+</span></div>
+            <div class="hero-metric-label">Team Members</div>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TRUSTED BY
+═══════════════════════════════════════ -->
+<section id="trusted" class="trusted-strip" aria-label="Trusted by businesses worldwide">
+  <div class="container">
+    <p style="text-align:center;font-family:var(--font-mono);font-size:14px;text-transform:uppercase;letter-spacing:.15em;font-weight:700;margin-bottom:var(--space-8);" class="gradient-text">Trusted by forward-thinking businesses</p>
+    <div class="trusted-logo-track" id="logo-track">
+      <span class="trusted-logo">TechVenture</span>
+      <span class="trusted-logo">Meridian Retail</span>
+      <span class="trusted-logo">CareClinic</span>
+      <span class="trusted-logo">SwiftLaunch</span>
+      <span class="trusted-logo">GreenGrocer</span>
+      <span class="trusted-logo">PulseGym</span>
+      <span class="trusted-logo">SolarGrid</span>
+      <span class="trusted-logo">EduSphere</span>
+      <span class="trusted-logo">ByteForge</span>
+      <span class="trusted-logo">Luminary</span>
+      <span class="trusted-logo">NovaBuild</span>
+      <span class="trusted-logo">Crestline</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SERVICES OVERVIEW
+═══════════════════════════════════════ -->
+<section id="services" class="section">
+  <div class="container">
+    <div style="text-align:center;max-width:600px;margin-inline:auto;margin-bottom:var(--space-16);" class="reveal">
+      <span class="section-label" style="background: #EAF8EE; color: #2E7D32; border: 1px solid rgba(46,125,50,0.15); border-radius: 999px; padding: 12px 24px; display: inline-block;">Our Services</span>
+      <div id="react-services-heading"></div>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Service Card 1 -->
+      <div class="service-card reveal" data-delay="0">
+        <img src="assets/images/svc_web_dev.png" alt="Website Development" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-5);display:block;" loading="lazy" />
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <h3 class="service-title">Website Development</h3>
+        <p class="service-description">Conversion-focused websites built with modern frameworks. Fast, secure, accessible, and designed to generate leads.</p>
+        <a href="services.html#web-development" class="service-arrow" id="svc-web-arrow">
+          Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service Card 2 -->
+      <div class="service-card reveal" data-delay="80">
+        <img src="assets/images/svc_mobile.png" alt="Mobile App Development" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-5);display:block;" loading="lazy" />
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        </div>
+        <h3 class="service-title">Mobile App Development</h3>
+        <p class="service-description">Native and cross-platform mobile applications for iOS and Android. Performance-first, intuitive, and scalable.</p>
+        <a href="services.html#mobile-apps" class="service-arrow" id="svc-mobile-arrow">
+          Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service Card 3 -->
+      <div class="service-card reveal" data-delay="160">
+        <img src="assets/images/svc_cloud.png" alt="Custom Software" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-5);display:block;" loading="lazy" />
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h3 class="service-title">Custom Software Development</h3>
+        <p class="service-description">Bespoke software solutions engineered to your exact business logic. ERP, CRM, and workflow platforms.</p>
+        <a href="services.html#custom-software" class="service-arrow" id="svc-custom-arrow">
+          Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service Card 4 -->
+      <div class="service-card reveal" data-delay="0">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=600&h=400" alt="E-Commerce Solutions" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-5);display:block;" loading="lazy" />
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3 class="service-title">E-Commerce Solutions</h3>
+        <p class="service-description">End-to-end e-commerce platforms with inventory management, payment gateways, and real-time analytics.</p>
+        <a href="services.html#ecommerce" class="service-arrow" id="svc-ecom-arrow">
+          Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service Card 5 -->
+      <div class="service-card reveal" data-delay="80">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=600&h=400" alt="Business Automation" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-5);display:block;" loading="lazy" />
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+        </div>
+        <h3 class="service-title">Business Automation</h3>
+        <p class="service-description">Automate repetitive workflows, integrate systems, and reduce manual effort with intelligent automation pipelines.</p>
+        <a href="services.html#automation" class="service-arrow" id="svc-auto-arrow">
+          Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Service Card 6 -->
+      <div class="service-card reveal" data-delay="160">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=600&h=400" alt="Cybersecurity" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-5);display:block;" loading="lazy" />
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="service-title">Cybersecurity Solutions</h3>
+        <p class="service-description">Protect your digital assets with comprehensive security audits, penetration testing, and compliance frameworks.</p>
+        <a href="services.html#cybersecurity" class="service-arrow" id="svc-cyber-arrow">
+          Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:var(--space-12);" class="reveal">
+      <a href="services.html" class="btn btn-secondary btn-lg" id="view-all-services">View All 18 Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     INDUSTRIES WE SERVE
+═══════════════════════════════════════ -->
+<section id="industries" class="section" style="position: relative; overflow: hidden;">
+  <!-- Background Image with Overlay -->
+  <div style="position: absolute; inset: 0; z-index: 0;">
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1920&h=1080" style="width: 100%; height: 100%; object-fit: cover;" alt="" />
+    <div style="position: absolute; inset: 0; background: rgba(15, 20, 25, 0.85);"></div>
+  </div>
+  <div class="container" style="position: relative; z-index: 1;">
+    <div style="text-align:center;max-width:560px;margin-inline:auto;margin-bottom:var(--space-14);" class="reveal">
+      <span class="section-label" style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2); color: #fff;">Industries</span>
+      <div id="react-industries-heading"></div>
+    </div>
+
+    <div id="react-industries-grid"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     WHY CHOOSE KRYPTONIX
+═══════════════════════════════════════ -->
+<section id="why-us" class="section">
+  <div class="container">
+    <div class="why-grid">
+      <!-- Left: Heading -->
+      <div class="reveal">
+        <span class="section-label">Why KryptonIX</span>
+        <h2 style="margin-bottom:var(--space-6);">Technology Partners Who Care About Your Results</h2>
+        <p style="margin-bottom:var(--space-10);">We don't just build software — we become a long-term partner invested in your business growth. Our team combines technical depth with strategic thinking.</p>
+        <a href="about.html" class="btn btn-secondary" id="why-learn-more">Learn About Our Approach</a>
+      </div>
+
+      <!-- Right: Feature list -->
+      <div class="why-feature-list">
+        <div class="why-feature reveal" data-delay="0">
+          <div class="why-feature-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>
+            <div class="why-feature-title">Innovation-First Mindset</div>
+            <div class="why-feature-desc">We stay ahead of technology trends, adopting modern frameworks and architectures that give your business a competitive edge.</div>
+          </div>
+        </div>
+        <div class="why-feature reveal" data-delay="80">
+          <div class="why-feature-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>
+            <div class="why-feature-title">Transparent Communication</div>
+            <div class="why-feature-desc">Real-time project dashboards, weekly status reports, and a dedicated project manager assigned to every engagement.</div>
+          </div>
+        </div>
+        <div class="why-feature reveal" data-delay="160">
+          <div class="why-feature-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>
+            <div class="why-feature-title">Security Built-In by Default</div>
+            <div class="why-feature-desc">Every solution we build follows security-first engineering practices — from code review to infrastructure hardening and compliance.</div>
+          </div>
+        </div>
+        <div class="why-feature reveal" data-delay="240">
+          <div class="why-feature-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>
+            <div class="why-feature-title">Long-Term Partnership Model</div>
+            <div class="why-feature-desc">We invest in understanding your business deeply, building ongoing relationships that evolve as your company grows and changes.</div>
+          </div>
+        </div>
+        <div class="why-feature reveal" data-delay="320">
+          <div class="why-feature-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>
+            <div class="why-feature-title">Reliable Delivery</div>
+            <div class="why-feature-desc">Structured sprints, milestone-based delivery, and quality assurance processes ensure projects are completed on time and to specification.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PROCESS WORKFLOW
+═══════════════════════════════════════ -->
+<section id="process" class="section" style="background:var(--color-abyss);">
+  <div class="container">
+    <div style="text-align:center;max-width:600px;margin-inline:auto;margin-bottom:var(--space-12);" class="reveal">
+      <span class="section-label" style="background:var(--color-surface);color:var(--color-cyan);border:none;box-shadow:0 2px 10px rgba(0,0,0,0.05);padding:8px 16px;border-radius:20px;">How We Work</span>
+      <h2 style="margin-top:var(--space-4);margin-bottom:var(--space-4);">From idea to launch —<br><span style="color:var(--color-cyan);">a proven process</span></h2>
+    </div>
+
+    <div class="timeline-wrapper reveal">
+      <!-- Step 1 -->
+      <div class="timeline-card step-1">
+        <div class="timeline-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <div class="timeline-badge">1</div>
+        </div>
+        <div class="timeline-step-num">01</div>
+        <h3 class="timeline-title">Discover</h3>
+        <p class="timeline-desc">We deep-dive into your business, goals, and target audience to define the right strategy.</p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="timeline-card step-2">
+        <div class="timeline-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+          <div class="timeline-badge">2</div>
+        </div>
+        <div class="timeline-step-num">02</div>
+        <h3 class="timeline-title">Design</h3>
+        <p class="timeline-desc">Our designers craft wireframes and high-fidelity mockups — you approve before we code.</p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="timeline-card step-3">
+        <div class="timeline-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          <div class="timeline-badge">3</div>
+        </div>
+        <div class="timeline-step-num">03</div>
+        <h3 class="timeline-title">Develop</h3>
+        <p class="timeline-desc">Engineers build the solution using the latest technologies, with weekly progress updates.</p>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="timeline-card step-4">
+        <div class="timeline-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 10.5L21 3"></path><path d="M16 3h5v5"></path><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"></path></svg>
+          <div class="timeline-badge">4</div>
+        </div>
+        <div class="timeline-step-num">04</div>
+        <h3 class="timeline-title">Deploy</h3>
+        <p class="timeline-desc">We launch on secure, fast cloud infrastructure with full QA and performance testing.</p>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="timeline-card step-5">
+        <div class="timeline-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
+          <div class="timeline-badge">5</div>
+        </div>
+        <div class="timeline-step-num">05</div>
+        <h3 class="timeline-title">Support</h3>
+        <p class="timeline-desc">24/7 maintenance, monitoring, and ongoing enhancements to keep you ahead.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PORTFOLIO SHOWCASE
+═══════════════════════════════════════ -->
+<section id="portfolio" class="section">
+  <div class="container">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:var(--space-6);margin-bottom:var(--space-14);">
+      <div class="reveal">
+        <span class="section-label">Portfolio</span>
+        <h2 style="margin-bottom:var(--space-4);">Work We're Proud Of</h2>
+        <p>A selection of projects across industries — each built to solve real business challenges.</p>
+      </div>
+      <a href="portfolio.html" class="btn btn-secondary reveal" id="view-portfolio">View All Projects</a>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="portfolio-card reveal" data-delay="0">
+        <img src="assets/images/portfolio_restaurant_1781715194954.png" alt="Restaurant booking platform" class="portfolio-image" loading="lazy" />
+        <div class="portfolio-info">
+          <div class="portfolio-tag">Booking System</div>
+          <h3 class="portfolio-title">Meridian Dining — Restaurant Platform</h3>
+          <p class="portfolio-desc">Full-stack reservation and table management system with real-time availability, customer loyalty tracking, and kitchen workflow integration.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal" data-delay="80">
+        <img src="assets/images/portfolio_health_1781715207612.png" alt="Healthcare clinic management system" class="portfolio-image" loading="lazy" />
+        <div class="portfolio-info">
+          <div class="portfolio-tag">Healthcare Software</div>
+          <h3 class="portfolio-title">CarePoint — Clinic Management System</h3>
+          <p class="portfolio-desc">Comprehensive patient management platform with appointment scheduling, electronic health records, billing automation, and doctor dashboards.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal" data-delay="0">
+        <img src="assets/images/portfolio_ecommerce_1781715221715.png" alt="E-commerce retail platform" class="portfolio-image" loading="lazy" />
+        <div class="portfolio-info">
+          <div class="portfolio-tag">E-Commerce</div>
+          <h3 class="portfolio-title">StyleVault — Fashion Retail Platform</h3>
+          <p class="portfolio-desc">Multi-vendor fashion marketplace with AR-powered try-on features, inventory synchronization, and personalized recommendation engine.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal" data-delay="80">
+        <img src="assets/images/portfolio_fitness_1781715237923.png" alt="Gym membership management app" class="portfolio-image" loading="lazy" />
+        <div class="portfolio-info">
+          <div class="portfolio-tag">Mobile App</div>
+          <h3 class="portfolio-title">PulseGym — Fitness Management App</h3>
+          <p class="portfolio-desc">Cross-platform mobile app for gym membership management, class bookings, workout tracking, trainer assignments, and payment processing.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TESTIMONIALS
+═══════════════════════════════════════ -->
+<section id="testimonials" class="section" style="background:var(--color-deep-slate);">
+  <div class="container">
+    <div style="text-align:center;max-width:520px;margin-inline:auto;margin-bottom:var(--space-14);" class="reveal">
+      <span class="section-label">Client Testimonials</span>
+      <h2 style="margin-bottom:var(--space-5);">What Our Clients Say</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal" data-delay="0">
+        <div class="testimonial-stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testimonial-text">"KryptonIX transformed our restaurant operations completely. The booking system they built has streamlined our front-of-house workflow and reduced no-shows by a substantial margin. The team was professional and communicative throughout."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><img src="https://picsum.photos/44/44?random=51" alt="Marco Rossi" /></div>
+          <div>
+            <div class="author-name">Marco Rossi</div>
+            <div class="author-role">Owner — Meridian Dining Group</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal" data-delay="80">
+        <div class="testimonial-stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testimonial-text">"We engaged KryptonIX for a complete digital transformation of our clinic. The patient management system they delivered has cut our administrative overhead significantly and improved our patient experience. Highly recommend."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><img src="https://picsum.photos/44/44?random=62" alt="Dr. Priya Sharma" /></div>
+          <div>
+            <div class="author-name">Dr. Priya Sharma</div>
+            <div class="author-role">Director — CarePoint Medical Centre</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal" data-delay="160">
+        <div class="testimonial-stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testimonial-text">"The e-commerce platform KryptonIX built for us handles thousands of orders daily without a hitch. Their team's attention to performance and scalability from the start saved us from painful re-builds. A genuinely excellent team."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><img src="https://picsum.photos/44/44?random=73" alt="Layla Hassan" /></div>
+          <div>
+            <div class="author-name">Layla Hassan</div>
+            <div class="author-role">CEO — StyleVault Fashion</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     STATISTICS
+═══════════════════════════════════════ -->
+<section id="statistics" class="section">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:var(--space-14);" class="reveal">
+      <span class="section-label">By The Numbers</span>
+      <h2 style="margin-bottom:var(--space-4);">Results That Speak for Themselves</h2>
+    </div>
+    <div class="stats-grid reveal">
+      <div class="stat-item">
+        <div class="stat-number"><span data-counter data-target="180" data-suffix="+">0</span></div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span data-counter data-target="140" data-suffix="+">0</span></div>
+        <div class="stat-label">Active Clients</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span data-counter data-target="12" data-suffix="+">0</span></div>
+        <div class="stat-label">Industries Served</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span data-counter data-target="8" data-suffix="+">0</span></div>
+        <div class="stat-label">Years in Business</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FAQ
+═══════════════════════════════════════ -->
+<section id="faq" class="section" style="background:var(--color-deep-slate);">
+  <div class="container">
+    <div style="text-align:center;max-width:520px;margin-inline:auto;margin-bottom:var(--space-14);" class="reveal">
+      <span class="section-label">FAQ</span>
+      <h2 style="margin-bottom:var(--space-5);">Frequently Asked Questions</h2>
+      <p>Quick answers to the questions we hear most often. Don't see yours? <a href="contact.html" style="color:var(--color-cyan);">Ask us directly.</a></p>
+    </div>
+
+    <div class="faq-container">
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false" id="faq-1-trigger">
+          How long does a typical web or app project take?
+          <div class="accordion-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+        </button>
+        <div class="accordion-content" id="faq-1-content">
+          <p class="accordion-body">Project timelines vary based on scope and complexity. A professional website typically takes 3–6 weeks. A custom mobile app or software platform ranges from 2–6 months. Enterprise solutions with complex integrations can take 6–12 months. We provide a detailed timeline estimate during the discovery phase.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false" id="faq-2-trigger">
+          Do you work with startups and small businesses?
+          <div class="accordion-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+        </button>
+        <div class="accordion-content" id="faq-2-content">
+          <p class="accordion-body">Absolutely. We work with businesses of all sizes — from solo founders launching their first MVP to large enterprises undergoing digital transformation. We have flexible engagement models and pricing packages designed specifically for startups and growing businesses.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false" id="faq-3-trigger">
+          What technologies do you specialize in?
+          <div class="accordion-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+        </button>
+        <div class="accordion-content" id="faq-3-content">
+          <p class="accordion-body">Our team works with a modern, broad technology stack. For web: React, Next.js, Vue.js, Node.js, Laravel, Django. For mobile: React Native, Flutter, Swift, Kotlin. For cloud: AWS, Azure, Google Cloud. For data: PostgreSQL, MongoDB, Redis. We recommend the right stack for your specific needs — not what's trendy.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false" id="faq-4-trigger">
+          Do you provide ongoing maintenance and support?
+          <div class="accordion-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+        </button>
+        <div class="accordion-content" id="faq-4-content">
+          <p class="accordion-body">Yes — we offer comprehensive post-launch maintenance and support packages. This includes bug fixes, security updates, performance monitoring, feature enhancements, and dedicated technical support. We also offer SLA-backed managed IT services for businesses that need guaranteed response times.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false" id="faq-5-trigger">
+          How do you handle project communication and transparency?
+          <div class="accordion-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+        </button>
+        <div class="accordion-content" id="faq-5-content">
+          <p class="accordion-body">Every client gets a dedicated project manager and access to a shared project portal with real-time task tracking. We conduct weekly status calls, share sprint progress reports, and maintain an open communication channel via Slack or your preferred platform. You always know where your project stands.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-trigger" aria-expanded="false" id="faq-6-trigger">
+          What is your pricing structure?
+          <div class="accordion-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+        </button>
+        <div class="accordion-content" id="faq-6-content">
+          <p class="accordion-body">We offer three pricing models: Fixed Price (ideal for well-defined projects with clear requirements), Time &amp; Materials (for projects with evolving requirements), and Dedicated Team (monthly retainer for ongoing development and operations). All pricing is transparent — no hidden fees. See our Pricing page for details.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:var(--space-12);" class="reveal">
+      <a href="faq.html" class="btn btn-secondary" id="view-all-faq">View All Questions</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CTA SECTION
+═══════════════════════════════════════ -->
+<section id="cta" class="section">
+  <div class="container">
+    <div class="cta-section reveal">
+      <span class="section-label" style="margin-inline:auto;">Start Your Project</span>
+      <h2 style="font-size:clamp(2rem,5vw,3.5rem);margin-block:var(--space-6);">
+        Ready to Transform<br/>Your Business?
+      </h2>
+      <p style="max-width:50ch;margin-inline:auto;margin-bottom:var(--space-10);font-size:var(--text-lg);">
+        Let's discuss your project and build a solution that moves your business forward. Schedule a free consultation with our team today.
+      </p>
+      <div style="display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html#get-started" class="btn btn-primary btn-lg" id="cta-main">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Schedule a Free Consultation
+        </a>
+        <a href="tel:+1234567890" class="btn btn-secondary btn-lg" id="cta-call">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.72 16"/></svg>
+          Call Us Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════
+     PROJECT FORM
+═══════════════════════════════════════ -->
+<section id="contact-form" class="project-form-section">
+  <div class="container">
+    <div style="text-align:center;max-width:600px;margin-inline:auto;margin-bottom:var(--space-12);" class="reveal">
+      <span class="section-label">Get Started</span>
+      <h2 style="margin-bottom:var(--space-4);">Tell us about your project</h2>
+      <p style="color:var(--color-ash);">Fill in the details below and we'll get back to you with a custom quote within 24 hours.</p>
+    </div>
+
+    <div class="project-form-card reveal">
+      <form id="project-request-form">
+        <!-- Business Info -->
+        <h3 class="form-group-title">Business Information</h3>
+        <div class="form-grid-2">
+          <div class="input-group">
+            <label class="input-label">Business Name *</label>
+            <input type="text" name="business_name" class="input-field" placeholder="e.g. Spice Garden Restaurant" required>
+          </div>
+          <div class="input-group">
+            <label class="input-label">Owner / Contact Name *</label>
+            <input type="text" name="owner_name" class="input-field" placeholder="Your name" required>
+          </div>
+          <div class="input-group">
+            <label class="input-label">Phone Number *</label>
+            <input type="tel" name="phone" class="input-field" placeholder="+91 98765 43210" required>
+          </div>
+          <div class="input-group">
+            <label class="input-label">Email Address *</label>
+            <input type="email" name="email" class="input-field" placeholder="you@business.com" required>
+          </div>
+          <div class="input-group">
+            <label class="input-label">Business Location</label>
+            <input type="text" name="business_location" class="input-field" placeholder="City, State">
+          </div>
+          <div class="input-group">
+            <label class="input-label">Business Type</label>
+            <input type="text" name="business_type" class="input-field" placeholder="e.g. Restaurant, Gym, Clinic">
+          </div>
+        </div>
+
+        <!-- Project Type -->
+        <h3 class="form-group-title">Project Type</h3>
+        <div class="options-grid">
+          <label class="option-card"><input type="checkbox" name="proj_type" value="Website"><span>Website</span></label>
+          <label class="option-card"><input type="checkbox" name="proj_type" value="Mobile App"><span>Mobile App</span></label>
+          <label class="option-card"><input type="checkbox" name="proj_type" value="Website + App"><span>Website + App</span></label>
+          <label class="option-card"><input type="checkbox" name="proj_type" value="CRM"><span>CRM</span></label>
+          <label class="option-card"><input type="checkbox" name="proj_type" value="ERP"><span>ERP</span></label>
+          <label class="option-card"><input type="checkbox" name="proj_type" value="SEO"><span>SEO</span></label>
+          <label class="option-card"><input type="checkbox" name="proj_type" value="Digital Marketing"><span>Digital Marketing</span></label>
+          <label class="option-card"><input type="checkbox" name="proj_type" value="Automation"><span>Automation</span></label>
+          <label class="option-card"><input type="checkbox" name="proj_type" value="Custom Software"><span>Custom Software</span></label>
+        </div>
+
+        <!-- Required Features -->
+        <h3 class="form-group-title">Required Features</h3>
+        <div class="options-grid">
+          <label class="option-card"><input type="checkbox" name="feature" value="Booking System"><span>Booking System</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Online Orders"><span>Online Orders</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Payment Gateway"><span>Payment Gateway</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Admin Dashboard"><span>Admin Dashboard</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Customer Login"><span>Customer Login</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="WhatsApp Integration"><span>WhatsApp Integration</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Google Maps"><span>Google Maps</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Reviews"><span>Reviews</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Membership System"><span>Membership System</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Inventory Management"><span>Inventory Management</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Analytics"><span>Analytics</span></label>
+          <label class="option-card"><input type="checkbox" name="feature" value="Notifications"><span>Notifications</span></label>
+        </div>
+
+        <!-- Budget -->
+        <h3 class="form-group-title">Budget</h3>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="budget" value="Under 10k"><span>Under ₹10,000</span></label>
+          <label class="option-card"><input type="radio" name="budget" value="10k-25k"><span>₹10,000 – ₹25,000</span></label>
+          <label class="option-card"><input type="radio" name="budget" value="25k-50k"><span>₹25,000 – ₹50,000</span></label>
+          <label class="option-card"><input type="radio" name="budget" value="50k-1L"><span>₹50,000 – ₹1,00,000</span></label>
+          <label class="option-card"><input type="radio" name="budget" value="Above 1L"><span>Above ₹1,00,000</span></label>
+        </div>
+
+        <!-- Timeline -->
+        <h3 class="form-group-title">Timeline</h3>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="timeline" value="Urgent"><span>Urgent</span></label>
+          <label class="option-card"><input type="radio" name="timeline" value="2-4 Weeks"><span>2–4 Weeks</span></label>
+          <label class="option-card"><input type="radio" name="timeline" value="1-2 Months"><span>1–2 Months</span></label>
+          <label class="option-card"><input type="radio" name="timeline" value="Flexible"><span>Flexible</span></label>
+        </div>
+
+        <!-- Notes -->
+        <h3 class="form-group-title">Additional Notes</h3>
+        <div class="input-group" style="margin-bottom:var(--space-8);">
+          <textarea name="additional_notes" class="input-field" rows="4" placeholder="Tell us more about your project, specific requirements, or questions..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit-form">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Submit Project Request
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     DARK FOOTER
+═══════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Col 1: Brand -->
+      <div class="footer-logo-col">
+        <a href="index.html" class="nav-logo" style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;" aria-label="KryptonIX">
+          <div class="logo-icon" style="background:#d48b51; border-radius:8px; padding:6px; display:flex;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <span style="color:#fff; font-size:24px; font-weight:900; font-family:var(--font-display);">KryptonIX</span>
+        </a>
+        <p>Your trusted digital transformation partner. We help businesses grow through custom websites, apps, and automation solutions.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <!-- Col 2: Services -->
+      <div>
+        <h4 class="footer-title">Services</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Website Development</a></li>
+          <li><a href="#services">Mobile App Development</a></li>
+          <li><a href="#services" style="color:#d48b51; font-weight:600;">E-Commerce</a></li>
+          <li><a href="#services">Business Automation</a></li>
+          <li><a href="#services">CRM Systems</a></li>
+          <li><a href="#services">Booking Platforms</a></li>
+          <li><a href="#services">SEO & Marketing</a></li>
+          <li><a href="#services">IT Consulting</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Industries -->
+      <div>
+        <h4 class="footer-title">Industries</h4>
+        <ul class="footer-links">
+          <li><a href="#industries">Restaurants</a></li>
+          <li><a href="#industries">Salons & Spas</a></li>
+          <li><a href="#industries">Gyms & Fitness</a></li>
+          <li><a href="#industries">Clinics</a></li>
+          <li><a href="#industries">Retail Stores</a></li>
+          <li><a href="#industries">Schools</a></li>
+          <li><a href="#industries">Pet Shops</a></li>
+          <li><a href="#industries">Startups</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Contact -->
+      <div>
+        <h4 class="footer-title">Contact Us</h4>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>hello@kryptonix.in</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+91 98765 43210</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Mumbai, Maharashtra, India</span>
+        </div>
+        <a href="#contact-form" class="footer-btn">Start a Project</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2024 KryptonIX. All rights reserved.</div>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/react-bundle.js"></script>
+</body>
+</html>

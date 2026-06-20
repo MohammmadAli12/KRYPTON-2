@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — KryptonIX | Our Story, Mission & Team</title>
+  <meta name="description" content="Learn about KryptonIX — our mission to help businesses grow through technology, our core values, and the expert team behind our digital transformation services." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23E07A5F'/><text x='16' y='22' font-size='18' font-weight='900' text-anchor='middle' fill='%23FAF6F0' font-family='sans-serif'>K</text></svg>" />
+  <link rel="stylesheet" href="assets/css/design-system.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <style>
+    .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-5); }
+    .team-card { background: var(--color-surface); border: 1px solid var(--color-fog-border-2); border-radius: var(--radius-lg); overflow: hidden; transition: all 0.35s var(--ease-out); }
+    .team-card:hover { border-color: rgba(0,212,255,0.2); transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .team-photo { width: 100%; height: 220px; object-fit: cover; }
+    .team-info { padding: 20px; }
+    .team-name { font-size: var(--text-base); font-weight: 700; color: var(--color-glacier); margin-bottom: 4px; letter-spacing: -0.02em; }
+    .team-role { font-size: var(--text-xs); color: var(--color-cyan); font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.08em; }
+    .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); }
+    .value-card { background: var(--color-surface); border: 1px solid var(--color-fog-border-2); border-radius: var(--radius-lg); padding: 28px; }
+    .value-number { font-family: var(--font-mono); font-size: 11px; color: var(--color-dust); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-4); }
+    .value-title { font-size: var(--text-xl); font-weight: 700; color: var(--color-glacier); margin-bottom: var(--space-3); letter-spacing: -0.02em; }
+    .value-desc { font-size: var(--text-sm); color: var(--color-ash); line-height: 1.7; max-width: none; }
+    @media (max-width: 900px) { .team-grid { grid-template-columns: repeat(2, 1fr); } .values-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .team-grid { grid-template-columns: 1fr 1fr; } .values-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<div class="noise-overlay" aria-hidden="true"></div>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo" aria-label="KryptonIX Home">
+      <div class="logo-icon" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="M3 4L10 10L3 16M11 4H17M11 16H17" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      Krypton<span class="accent">IX</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="industries.html" class="nav-link">Industries</a></li>
+      <li><a href="solutions.html" class="nav-link">Solutions</a></li>
+      <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+      <li><a href="about.html" class="nav-link active">About</a></li>
+      <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-secondary btn-sm">Contact</a>
+      <a href="contact.html#get-started" class="btn btn-primary btn-sm">Get Started</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <a href="services.html" class="nav-link">Services</a>
+  <a href="industries.html" class="nav-link">Industries</a>
+  <a href="solutions.html" class="nav-link">Solutions</a>
+  <a href="portfolio.html" class="nav-link">Portfolio</a>
+  <a href="about.html" class="nav-link">About</a>
+  <a href="pricing.html" class="nav-link">Pricing</a>
+  <a href="blog.html" class="nav-link">Blog</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+  <div style="padding-top:1rem;border-top:1px solid var(--color-fog-border)"><a href="contact.html#get-started" class="btn btn-primary" style="width:100%;justify-content:center">Get Started</a></div>
+</div>
+
+<main>
+
+<!-- Page Header -->
+<header class="page-header">
+  <div class="container">
+    <span class="section-label" style="margin-inline:auto;">Our Story</span>
+    <h1 style="margin-block:var(--space-5);max-width:640px;margin-inline:auto;">Built by Engineers.<br/>Driven by Your Growth.</h1>
+    <p style="max-width:55ch;margin-inline:auto;font-size:var(--text-lg);">KryptonIX was founded with a single belief: technology, when applied thoughtfully, transforms businesses and lives.</p>
+  </div>
+</header>
+
+<!-- Mission & Vision -->
+<section class="section">
+  <div class="container">
+    <div class="why-grid">
+      <div class="reveal">
+        <span class="section-label">Who We Are</span>
+        <h2 style="margin-bottom:var(--space-6);">A Team of Engineers, Designers & Strategists</h2>
+        <p style="margin-bottom:var(--space-5);">Founded over 8 years ago, KryptonIX has grown from a small web development studio into a full-service digital transformation partner. We've helped businesses across 12 industries — from local restaurants to multi-national enterprises — modernize their technology, automate their operations, and grow their digital presence.</p>
+        <p>Our team of 40+ engineers, designers, and strategists brings deep technical expertise paired with genuine business understanding. We don't just build what you ask for — we help you define what you actually need.</p>
+      </div>
+      <div class="reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);">
+        <div class="card" style="text-align:center;padding:32px 20px;">
+          <div class="stat-number" style="font-size:2.5rem;"><span data-counter data-target="180" data-suffix="+">0</span></div>
+          <div style="font-size:var(--text-sm);color:var(--color-ash);margin-top:var(--space-2);font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.08em;">Projects</div>
+        </div>
+        <div class="card" style="text-align:center;padding:32px 20px;">
+          <div class="stat-number" style="font-size:2.5rem;"><span data-counter data-target="40" data-suffix="+">0</span></div>
+          <div style="font-size:var(--text-sm);color:var(--color-ash);margin-top:var(--space-2);font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.08em;">Team Members</div>
+        </div>
+        <div class="card" style="text-align:center;padding:32px 20px;">
+          <div class="stat-number" style="font-size:2.5rem;"><span data-counter data-target="12" data-suffix="+">0</span></div>
+          <div style="font-size:var(--text-sm);color:var(--color-ash);margin-top:var(--space-2);font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.08em;">Industries</div>
+        </div>
+        <div class="card" style="text-align:center;padding:32px 20px;">
+          <div class="stat-number" style="font-size:2.5rem;"><span data-counter data-target="8" data-suffix="+">0</span></div>
+          <div style="font-size:var(--text-sm);color:var(--color-ash);margin-top:var(--space-2);font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.08em;">Years Active</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mission & Vision -->
+<section class="section" style="background:var(--color-deep-slate);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-8);align-items:start;">
+      <div class="card reveal" style="border-color:rgba(0,212,255,0.15);background:rgba(0,212,255,0.03);">
+        <div style="font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--color-cyan);margin-bottom:var(--space-4);">Our Mission</div>
+        <h3 style="font-size:var(--text-2xl);margin-bottom:var(--space-4);">Helping businesses grow through technology.</h3>
+        <p style="max-width:none;">Every solution we build, every strategy we recommend, and every partnership we enter is guided by this purpose. Technology is the tool — your growth is the goal.</p>
+      </div>
+      <div class="card reveal" data-delay="80">
+        <div style="font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--color-cyan);margin-bottom:var(--space-4);">Our Vision</div>
+        <h3 style="font-size:var(--text-2xl);margin-bottom:var(--space-4);">To become the most trusted digital transformation partner for businesses worldwide.</h3>
+        <p style="max-width:none;">We're building toward a world where every business — regardless of size or sector — has access to enterprise-grade digital capabilities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Core Values -->
+<section class="section">
+  <div class="container">
+    <div style="text-align:center;max-width:520px;margin-inline:auto;margin-bottom:var(--space-14);" class="reveal">
+      <span class="section-label">Core Values</span>
+      <h2 style="margin-bottom:var(--space-4);">The Principles Behind Every Decision</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card reveal" data-delay="0">
+        <div class="value-number">01</div>
+        <div class="value-title">Innovation</div>
+        <p class="value-desc">We stay at the forefront of technology — not because it's trendy, but because modern tools genuinely produce better results for our clients. We invest in learning, experimentation, and continuous improvement.</p>
+      </div>
+      <div class="value-card reveal" data-delay="80">
+        <div class="value-number">02</div>
+        <div class="value-title">Reliability</div>
+        <p class="value-desc">When we commit to a deadline, a spec, or a budget — we honor it. Our clients depend on us, and we take that responsibility seriously. Reliability is the foundation of every long-term relationship we build.</p>
+      </div>
+      <div class="value-card reveal" data-delay="160">
+        <div class="value-number">03</div>
+        <div class="value-title">Transparency</div>
+        <p class="value-desc">No black boxes. No hidden fees. No surprises. We communicate openly about timelines, technical challenges, costs, and trade-offs. Our clients always know where their project stands.</p>
+      </div>
+      <div class="value-card reveal" data-delay="0">
+        <div class="value-number">04</div>
+        <div class="value-title">Security</div>
+        <p class="value-desc">Security is not a feature — it's a foundation. Every system we build follows security-by-design principles: encrypted data, secure authentication, audited code, and compliance with industry standards.</p>
+      </div>
+      <div class="value-card reveal" data-delay="80">
+        <div class="value-number">05</div>
+        <div class="value-title">Customer Success</div>
+        <p class="value-desc">Our success is measured by our clients' success. We celebrate their wins, learn from their setbacks, and invest in their growth as genuinely as we would our own. A client's win is always our win.</p>
+      </div>
+      <div class="value-card reveal" data-delay="160">
+        <div class="value-number">06</div>
+        <div class="value-title">Long-Term Partnership</div>
+        <p class="value-desc">We don't optimize for the transaction — we optimize for the relationship. Our best work happens when we know a client's business deeply. That depth comes from years of partnership, not a single project engagement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="section" style="background:var(--color-deep-slate);">
+  <div class="container">
+    <div style="text-align:center;max-width:520px;margin-inline:auto;margin-bottom:var(--space-14);" class="reveal">
+      <span class="section-label">Our Team</span>
+      <h2 style="margin-bottom:var(--space-4);">The People Behind KryptonIX</h2>
+      <p>A team of 40+ specialists in engineering, design, cloud, security, and strategy — all aligned on a single mission.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal" data-delay="0">
+        <img src="https://picsum.photos/280/220?random=81" alt="Alex Morgan, CEO" class="team-photo" loading="lazy" />
+        <div class="team-info">
+          <div class="team-name">Alex Morgan</div>
+          <div class="team-role">CEO &amp; Co-Founder</div>
+        </div>
+      </div>
+      <div class="team-card reveal" data-delay="60">
+        <img src="https://picsum.photos/280/220?random=82" alt="Sarah Chen, CTO" class="team-photo" loading="lazy" />
+        <div class="team-info">
+          <div class="team-name">Sarah Chen</div>
+          <div class="team-role">CTO &amp; Co-Founder</div>
+        </div>
+      </div>
+      <div class="team-card reveal" data-delay="120">
+        <img src="https://picsum.photos/280/220?random=83" alt="James Okafor, Head of Design" class="team-photo" loading="lazy" />
+        <div class="team-info">
+          <div class="team-name">James Okafor</div>
+          <div class="team-role">Head of Design</div>
+        </div>
+      </div>
+      <div class="team-card reveal" data-delay="180">
+        <img src="https://picsum.photos/280/220?random=84" alt="Natasha Patel, VP Engineering" class="team-photo" loading="lazy" />
+        <div class="team-info">
+          <div class="team-name">Natasha Patel</div>
+          <div class="team-role">VP of Engineering</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:var(--space-10);" class="reveal">
+      <a href="careers.html" class="btn btn-secondary btn-lg" id="about-careers">Join Our Team — View Open Roles</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta-section reveal">
+      <span class="section-label" style="margin-inline:auto;">Work With Us</span>
+      <h2 style="margin-block:var(--space-6);">Let's Build Something Great Together</h2>
+      <p style="max-width:50ch;margin-inline:auto;margin-bottom:var(--space-10);font-size:var(--text-lg);">Whether you're a startup with an idea or an enterprise ready to transform — we'd love to hear from you.</p>
+      <a href="contact.html#get-started" class="btn btn-primary btn-lg" id="about-cta">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        Start a Conversation
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:var(--space-4);display:inline-flex;">
+          <div class="logo-icon" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="M3 4L10 10L3 16M11 4H17M11 16H17" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          Krypton<span class="accent">IX</span>
+        </a>
+        <p>Helping businesses grow through technology.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-link" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h6>Services</h6><ul class="footer-links"><li><a href="services.html" class="footer-link">All Services</a></li><li><a href="services.html#web-development" class="footer-link">Website Development</a></li><li><a href="services.html#mobile-apps" class="footer-link">Mobile Apps</a></li><li><a href="services.html#cybersecurity" class="footer-link">Cybersecurity</a></li></ul></div>
+      <div class="footer-col"><h6>Company</h6><ul class="footer-links"><li><a href="about.html" class="footer-link">About Us</a></li><li><a href="portfolio.html" class="footer-link">Portfolio</a></li><li><a href="careers.html" class="footer-link">Careers</a></li><li><a href="blog.html" class="footer-link">Blog</a></li></ul></div>
+      <div class="footer-col"><h6>Solutions</h6><ul class="footer-links"><li><a href="solutions.html" class="footer-link">All Solutions</a></li><li><a href="pricing.html" class="footer-link">Pricing</a></li><li><a href="case-studies.html" class="footer-link">Case Studies</a></li></ul></div>
+      <div class="footer-col"><h6>Contact</h6><ul class="footer-links"><li><a href="contact.html" class="footer-link">Contact Us</a></li><li><a href="faq.html" class="footer-link">FAQ</a></li><li><a href="mailto:hello@kryptonix.com" class="footer-link">hello@kryptonix.com</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">&copy; 2025 KryptonIX. All rights reserved.</p>
+      <nav class="footer-legal"><a href="privacy.html" class="footer-link">Privacy Policy</a><a href="terms.html" class="footer-link">Terms &amp; Conditions</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
+
